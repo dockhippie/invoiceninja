@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/php-apache:8.4-amd64@sha256:a2d1d54518eac7f49ee5b8461053e9dffa120486ec4f36ae43da1c20e861e572
+FROM ghcr.io/dockhippie/php-apache:8.4-amd64@sha256:f10e5a18b0557366854d165e85d46fce101203f2601cfe73fc228abeeae75555
 
 VOLUME ["/var/lib/invoiceninja"]
 EXPOSE 8080
